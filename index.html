@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algebra Coach</title>
+<meta name="claude:search" content="A step-by-step Algebra 1 coach that walks a student through each move of a problem: watch a worked example, solve it together one choice at a time, then try alone with hints. Covers equations, inequalities, functions, lines, systems, exponents, factoring and quadratics, plus brush-up topics. Looks like a clean graph-paper notebook with a work board and a coach bubble.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Algebra Coach">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, patient, one thing at a time; short plain sentences for a 9th grader who needs hand-holding.
+   IDEA: a graph-paper notebook where the work grows line by line, with a coach beside it.
+   PICTURE: the work board itself, large, with each step written in as she earns it.
+   COLOUR and TYPE: paper white with faint blue grid, graphite ink, marker blue accent, soft green for right; Lexend (built for easy reading).
+   LAYOUT: board on top, coach question and big answer buttons below; stacks to one column on a phone. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfcff,#10141c);--paper:light-dark(#ffffff,#171c27);--grid:light-dark(#e3ebfa,#222a3a);--ink:light-dark(#1d232c,#e8ecf3);--mute:light-dark(#5d6675,#9aa4b5);--blue:light-dark(#2350d8,#7b9bff);--blueBg:light-dark(#eaf0ff,#1d2945);--ok:light-dark(#18804a,#4fd18b);--okBg:light-dark(#e6f6ed,#16301f);--no:light-dark(#c2412f,#ff8a78);--noBg:light-dark(#fdeeeb,#3a1d19);--line:light-dark(#d9dfe9,#2c3445)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.85em;line-height:1.1;margin:0 2px}.fr i{font-style:normal;padding:0 3px}.fr i:first-child{border-bottom:2px solid currentColor}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(4vw,14px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+header h1{font-size:22px;margin:0;font-weight:700;letter-spacing:-.01em;flex:1}
+header h1 small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
+.nav{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:8px 14px;min-height:44px;font-size:15px}
+.nav.on{background:var(--blueBg);border-color:var(--blue);color:var(--blue)}
+</style>
+<header><div class="wrap">
+  <h1>Algebra Coach<small>One step at a time. No timer. No rush.</small></h1>
+  <button class="nav" id="navHome">Topics</button>
+  <button class="nav" id="navProg">Progress</button>
+</div></header>
+
+<style>
+.view{display:none;padding:22px 0 60px}.view.show{display:block}
+.hero{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:20px}
+.hero p{margin:0;flex:1 1 280px;color:var(--mute);font-size:16px;max-width:60ch}
+.go{background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 20px;min-height:48px;font-weight:600}
+.unit{margin:22px 0 8px;font-size:15px;color:var(--mute);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}
+.sk{display:flex;align-items:center;gap:12px;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:72px}
+.sk:hover{border-color:var(--blue)}
+.sk b{display:block;font-weight:600}.sk span{font-size:14px;color:var(--mute)}
+.badge{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;background:var(--grid);color:var(--mute)}
+.badge.l1{background:var(--blueBg);color:var(--blue)}.badge.l2{background:var(--blue);color:#fff}.badge.m{background:var(--ok);color:#fff}
+</style>
+<section class="view show" id="home"><div class="wrap">
+  <div class="hero"><p>Algebra 1, step by step. Every topic starts with an example, then we solve some together, then you try on your own. Hints are always there. The Brush-up topics at the bottom are for when a sign or a basic step keeps tripping you up.</p><button class="go" id="nextUp">Pick up where I left off</button></div>
+  <div id="units"></div>
+</div></section>
+
+<style>
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.top h2{margin:0;font-size:26px;line-height:1.1;flex:1;text-wrap:balance}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 14px;min-height:44px;font-size:15px}
+.mode.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lesson{background:var(--blueBg);border-radius:14px;padding:14px 18px;margin-bottom:14px}
+.lesson ul{margin:6px 0 0;padding-left:20px}.lesson li{margin:3px 0}
+.lesson summary{cursor:pointer;font-weight:600;color:var(--blue);min-height:32px}
+.board{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--line);border-radius:16px;padding:18px clamp(14px,3vw,28px);min-height:200px}
+.story{font-size:17px;background:var(--paper);border-radius:10px;padding:10px 12px;margin-bottom:10px;border:1px solid var(--line)}
+.prob{font-size:clamp(24px,4.6vw,34px);font-weight:600;text-align:center;padding:6px 0 10px;overflow-wrap:anywhere}
+.lines{display:flex;flex-direction:column;align-items:center;gap:4px}
+.ln{font-size:clamp(19px,3.6vw,25px);background:var(--paper);padding:2px 10px;border-radius:8px;overflow-wrap:anywhere;text-align:center}
+.ln b{color:var(--ok)}.ln.chk{font-size:17px;color:var(--ok)}
+.ln svg,.prob svg{display:block;margin:6px auto}
+.ln.new{animation:pop .35s ease}@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.gr{max-width:100%;height:auto}.gr .gl{stroke:var(--grid);stroke-width:.4}.gr .ax{stroke:var(--mute);stroke-width:.7}.gr .lnL{stroke:var(--blue);stroke-width:1.6}.gr circle{fill:var(--no)}.gr text{fill:var(--mute);font-size:4px;font-family:Lexend,sans-serif}
+.nl .t{stroke:var(--mute);stroke-width:1}.nl text{fill:var(--ink);font-size:9px;font-family:Lexend,sans-serif}.nl .ray{stroke:var(--blue);stroke-width:4;stroke-linecap:round}
+</style>
+<section class="view" id="work"><div class="wrap">
+  <div class="top"><h2 id="skTitle"></h2><div class="modes" id="modes"></div></div>
+  <details class="lesson" id="lesson"><summary>The big idea</summary><ul id="lessonList"></ul></details>
+  <div class="board" id="board"></div>
+
+<style>
+.coach{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px clamp(14px,3vw,22px)}
+.q{display:flex;gap:10px;align-items:flex-start;font-size:18px;font-weight:500}
+.q .txt{flex:1}
+.say{border:1px solid var(--line);background:var(--paper);border-radius:10px;width:44px;height:44px;flex:none;display:grid;place-items:center}
+.say svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:14px}
+.opt{border:2px solid var(--line);background:var(--paper);border-radius:14px;padding:12px 14px;min-height:56px;font-size:19px;text-align:center}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt.ok{border-color:var(--ok);background:var(--okBg)}
+.opt.no{border-color:var(--no);background:var(--noBg);animation:shake .3s}
+.opt.shown{border-color:var(--ok);background:var(--okBg)}
+.opt:disabled{cursor:default}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.fb{margin-top:12px;border-radius:12px;padding:10px 14px;display:none;font-size:16px}
+.fb.show{display:block}.fb.good{background:var(--okBg);color:var(--ok)}.fb.bad{background:var(--noBg);color:var(--no)}.fb.info{background:var(--blueBg);color:var(--blue)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 16px;min-height:48px;font-size:16px}
+.btn.pri{background:var(--blue);color:#fff;border-color:var(--blue);font-weight:600}
+.pad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:340px;margin-top:12px}
+.pad button{min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--paper);font-size:20px}
+.pad .chkb{grid-column:span 2;background:var(--ok);color:#fff;border-color:var(--ok);font-weight:600;font-size:17px}
+.ansrow{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:600;margin-top:10px;flex-wrap:wrap}
+.ansbox{min-width:120px;min-height:52px;border:2px solid var(--blue);border-radius:12px;padding:6px 14px;background:var(--paper)}
+.ansbox:empty::before{content:"?";color:var(--mute)}
+.hintlist .ln{font-size:18px}
+.streak{font-size:14px;color:var(--mute)}
+</style>
+  <div class="coach" id="coach"></div>
+</div></section>
+
+<style>
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{text-align:right;white-space:nowrap}
+.note{color:var(--mute);font-size:14px;margin-top:12px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section class="view" id="prog"><div class="wrap">
+  <h2 style="font-size:26px;margin:0 0 6px">Progress</h2>
+  <p class="note" style="margin:0 0 14px">Saved on this device. "Solved" counts problems finished. "Hints" counts hints used on her own.</p>
+  <table class="stack" id="progTable"></table>
+  <div class="row"><button class="btn" id="resetBtn">Reset all progress</button><span id="resetAsk"></span></div>
+</div></section>
+
+<script>
+{
+/*GEN-START*/
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const NZ=(a,b)=>{let n;do n=R(a,b);while(!n);return n};
+const pick=a=>a[R(0,a.length-1)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const ab=Math.abs;
+const f=n=>n<0?'−'+(-n):''+n;
+const P=n=>n<0?'('+f(n)+')':f(n);
+const T=(c,v='x')=>v===''?f(c):c===1?v:c===-1?'−'+v:f(c)+v;
+const E=ts=>{let s='';for(const[c,v]of ts){if(!c)continue;if(!s)s=T(c,v);else s+=c<0?' − '+T(-c,v):' + '+T(c,v)}return s||'0'};
+const fr=(a,b)=>`<span class="fr"><i>${a}</i><i>${b}</i></span>`;
+const gcd=(a,b)=>{a=ab(a);b=ab(b);while(b)[a,b]=[b,a%b];return a||1};
+const fracStr=(p,q)=>{const g=gcd(p,q);p/=g;q/=g;if(q<0){p=-p;q=-q}return q===1?f(p):(p<0?'−':'')+fr(ab(p),q)};
+const mulRule=(a,b)=>(a<0)===(b<0)?'same signs give a positive.':'different signs give a negative.';
+const S=(q,right,wrongs=[],o={})=>{const seen=new Set([right]);const opts=[{t:right,ok:true}];for(const w of wrongs){const [t,fb]=Array.isArray(w)?w:[w,''];if(seen.has(t))continue;seen.add(t);opts.push({t,fb})}return{q,opts:shuf(opts),say:o.say||'',line:o.line||''}};
+const undo=c=>c>0?`Subtract ${c} from both sides`:`Add ${-c} to both sides`;
+const undoWrong=c=>c>0?`Add ${c} to both sides`:`Subtract ${-c} from both sides`;
+const pm=c=>c>0?'−':'+';
+
+function graph({Rg=6,m=null,b=0,pts=[],w=220,lines=[]}){
+  const X=x=>(x+Rg)*100/(2*Rg),Y=y=>100-X(y);let g='';
+  for(let i=-Rg;i<=Rg;i++){const c=i?'gl':'gl ax';g+=`<line x1="${X(i)}" y1="0" x2="${X(i)}" y2="100" class="${c}"/><line x1="0" y1="${Y(i)}" x2="100" y2="${Y(i)}" class="${c}"/>`}
+  g+=`<text x="${X(Rg)-4}" y="${Y(0)-1.5}">x</text><text x="${X(0)+1.5}" y="4">y</text>`;
+  if(m!==null)g+=`<line class="lnL" x1="${X(-Rg-2)}" y1="${Y(m*(-Rg-2)+b)}" x2="${X(Rg+2)}" y2="${Y(m*(Rg+2)+b)}"/>`;
+  for(const[lm,lb]of lines)g+=`<line class="lnL" x1="${X(-Rg-2)}" y1="${Y(lm*(-Rg-2)+lb)}" x2="${X(Rg+2)}" y2="${Y(lm*(Rg+2)+lb)}"/>`;
+  for(const[x,y]of pts)g+=`<circle cx="${X(x)}" cy="${Y(y)}" r="1.8"/>`;
+  return `<svg class="gr" viewBox="0 0 100 100" style="width:${w}px;overflow:hidden" aria-label="graph">${g}</svg>`;
+}
+function numLine(s,r){
+  const W=300,lo=s-5,X=v=>15+(v-lo)*27;let g=`<line class="t" x1="5" y1="30" x2="${W-5}" y2="30"/>`;
+  for(let v=lo;v<=s+5;v++)g+=`<line class="t" x1="${X(v)}" y1="25" x2="${X(v)}" y2="35"/><text x="${X(v)}" y="50" text-anchor="middle">${f(v)}</text>`;
+  const right=r==='>'||r==='≥';g+=`<line class="ray" x1="${X(s)}" y1="30" x2="${right?W-8:8}" y2="30"/>`;
+  const fill=r==='≥'||r==='≤';g+=`<circle cx="${X(s)}" cy="30" r="6" style="stroke:var(--blue);stroke-width:2.5;fill:${fill?'var(--blue)':'var(--paper)'}"/>`;
+  return `<svg class="nl" viewBox="0 0 ${W} 56" style="width:min(100%,360px)">${g}</svg><div style="font-size:14px;color:var(--mute)">${fill?'Filled dot: '+f(s)+' is included.':'Open dot: '+f(s)+' itself is not included.'}</div>`;
+}
+
+function factorSteps(p,q){const b=p+q,c=p*q,w=[[`${f(-p)} and ${f(-q)}`,`Those multiply to ${f(c)} but add to ${f(-b)}.`]];
+  for(let d=1;d<=ab(c);d++){if(c%d)continue;for(const x of [d,-d]){const y=c/x;if(x+y!==b&&w.length<3&&!(x===-p&&y===-q)&&!(x===-q&&y===-p)&&x<=y)w.push([`${f(x)} and ${f(y)}`,`Those multiply to ${f(c)} but add to ${f(x+y)}.`])}}
+  return[S(`Find two numbers that MULTIPLY to ${f(c)} and ADD to ${f(b)}. Which pair?`,`${f(p)} and ${f(q)}`,w,{say:c>0?'Positive product: both numbers have the same sign.':'Negative product: one is positive, one is negative.'})]}
+function addSteps(a,b){
+  const same=(a<0)===(b<0),sum=a+b,st=[];
+  st.push(S(`Look at the signs of ${f(a)} and ${f(b)}. Same or different?`,same?'Same signs':'Different signs',[same?['Different signs',`Check again: both are ${a<0?'negative':'positive'}.`]:['Same signs','One is positive and one is negative. That is different.']],{say:same?'Same signs: add the sizes and keep the sign.':'Different signs: subtract the sizes. The answer takes the sign of the number farther from zero.'}));
+  if(same){
+    st.push(S(`Add the sizes: ${ab(a)} + ${ab(b)} = ?`,''+(ab(a)+ab(b)),[[''+ab(ab(a)-ab(b)),'That is subtracting. Same signs means add the sizes.'],''+(ab(a)+ab(b)+1)]));
+    st.push(S('What sign does the answer get?',a<0?'Negative (−)':'Positive (+)',[a<0?['Positive (+)','Both numbers are negative, so the answer stays negative.']:['Negative (−)','Both numbers are positive, so the answer is positive.']],{line:`${f(a)} + ${P(b)} = <b>${f(sum)}</b>`}));
+  }else{
+    const big=ab(a)>ab(b)?a:b,small=big===a?b:a;
+    st.push(S(`Subtract the sizes: ${ab(big)} − ${ab(small)} = ?`,''+(ab(big)-ab(small)),[[''+(ab(a)+ab(b)),'Different signs means subtract the sizes, not add.'],''+(ab(big)-ab(small)+2)]));
+    st.push(S(`Which number is farther from zero: ${f(a)} or ${f(b)}?`,f(big),[[f(small),`Look at size only: ${ab(big)} is bigger than ${ab(small)}.`]],{say:`${f(big)} is farther from zero, so the answer is ${big<0?'negative':'positive'}.`,line:`${f(a)} + ${P(b)} = <b>${f(sum)}</b>`}));
+  }
+  return st;
+}
+
+function twoStepSteps(a,c,d,s,askFirst){
+  const k=d-c,st=[];
+  if(askFirst)st.push(S(`Two things happen to x: it is multiplied by ${f(a)}, then ${c>0?c+' is added':ab(c)+' is subtracted'}. Which do we undo FIRST?`,`Undo the ${c>0?'+':'−'} ${ab(c)} first`,[[`Undo the × ${f(a)} first`,'We undo in reverse order. Plus and minus come off first, times and divide last. (Shoes come off before socks.)']],{say:'Plus and minus first. Times and divide last.'}));
+  st.push(S(`How do we undo the ${c>0?'+':'−'} ${ab(c)}?`,undo(c),[[undoWrong(c),'To undo something, do the OPPOSITE to both sides.']],{line:`${E([[a,'x'],[c,'']])} ${pm(c)} ${ab(c)} = ${f(d)} ${pm(c)} ${ab(c)}`}));
+  st.push(S('What is the new equation?',`${T(a)} = ${f(k)}`,[[`${T(a)} = ${f(d+c)}`,`Right side: ${f(d)} ${pm(c)} ${ab(c)} = ${f(k)}.`],[`x = ${f(k)}`,`The ${f(a)} is still stuck to x. We undo it next.`]],{line:`${T(a)} = ${f(k)}`}));
+  st.push(S(`Now undo the × ${f(a)}.`,`Divide both sides by ${f(a)}`,[[`Subtract ${f(a)} from both sides`,`x is multiplied by ${f(a)}. The opposite of multiply is divide.`],[`Multiply both sides by ${f(a)}`,'Do the opposite of multiply.']],{line:`x = ${f(k)} ÷ ${P(a)}`}));
+  st.push(S(`${f(k)} ÷ ${P(a)} = ?`,`x = ${f(s)}`,[[`x = ${f(-s)}`,'Sign check: '+mulRule(k,a)],[`x = ${f(k*a)}`,'That is multiplying. We divide.']],{line:`x = <b>${f(s)}</b>`}));
+  return st;
+}
+const chk2=(a,c,s,d)=>`Check: ${f(a)} × ${P(s)} ${c>0?'+':'−'} ${ab(c)} = ${f(d)} ✓`;
+
+const GEN={
+int_add(){let a,b;do{a=NZ(-12,12);b=NZ(-12,12)}while((a>0&&b>0)||ab(a)===ab(b));
+  return{start:`${f(a)} + ${P(b)}`,steps:addSteps(a,b),final:{kind:'num',label:'Answer =',value:a+b}}},
+int_sub(){let a,b;do{a=NZ(-12,12);b=NZ(-12,12)}while(ab(a)===ab(b));
+  const st=[S('Subtraction trick: Keep, Change, Change. Keep the first number. Change − to +. Change the sign of the second number.',`${f(a)} + ${P(-b)}`,[[`${f(a)} + ${P(b)}`,"You changed − to +, but you also need to flip the second number's sign."],[`${f(-a)} + ${P(-b)}`,'Keep the first number exactly as it is.']],{line:`${f(a)} + ${P(-b)}`}),...addSteps(a,-b)];
+  return{start:`${f(a)} − ${P(b)}`,steps:st,final:{kind:'num',label:'Answer =',value:a-b}}},
+like_terms(){let a,b,c,d;do{a=NZ(-6,8);b=NZ(-6,8);c=NZ(-9,9);d=NZ(-9,9)}while(!(a+b)||!(c+d)||a===b);
+  return{start:E([[a,'x'],[c,''],[b,'x'],[d,'']]),steps:[
+   S('Like terms have the same letter part. Which two are the x terms?',`${T(a)} and ${T(b)}`,[[`${T(a)} and ${f(c)}`,'One has an x and one is a plain number. Not alike.'],[`${f(c)} and ${f(d)}`,'Those are plain numbers. Look for the x.']],{say:'Group them: x terms together, plain numbers together. Each term keeps the sign in front of it.',line:`${E([[a,'x'],[b,'x']])} &nbsp;and&nbsp; ${E([[c,''],[d,'']])}`}),
+   S(`Combine the x terms: ${E([[a,'x'],[b,'x']])} = ?`,T(a+b),[[T(a-b),`Watch the sign in front of ${T(ab(b))}. It belongs to that term.`],[T(a*b),'Add the numbers in front. Do not multiply.']]),
+   S(`Combine the plain numbers: ${E([[c,''],[d,'']])} = ?`,f(c+d),[[f(c-d),'Keep the sign in front of each number.'],[f(-(c+d)),'Check the sign of your answer.']]),
+   S('Put it together. The simplified expression is:',E([[a+b,'x'],[c+d,'']]),[[E([[a+b+c+d,'x']]),'x terms and plain numbers can never be squished into one term.'],[E([[a-b,'x'],[c+d,'']]),'Check the x part again.'],[E([[a+b,'x'],[c-d,'']]),'Check the number part again.']],{line:`= <b>${E([[a+b,'x'],[c+d,'']])}</b>`})],final:{kind:'step'}}},
+distribute(){const a=pick([2,3,4,5,6,-2,-3,-4,-5]),b=R(1,6),c=NZ(-9,9);
+  return{start:`${f(a)}(${E([[b,'x'],[c,'']])})`,steps:[
+   S(`The ${f(a)} outside multiplies EVERY term inside. First: ${P(a)} × ${T(b)} = ?`,T(a*b),[[T(a+b),'This is multiplying, not adding.'],[T(b),`Don't forget to multiply by ${f(a)}.`],[T(-a*b),'Sign check: '+mulRule(a,b)]],{line:`${T(a*b)} ...`}),
+   S(`Now the second term: ${P(a)} × ${P(c)} = ?`,f(a*c),[[f(c),`This is the step people skip. The ${f(a)} multiplies this term too.`],[f(-a*c),'Sign check: '+mulRule(a,c)]]),
+   S('So the answer is:',E([[a*b,'x'],[a*c,'']]),[[E([[a*b,'x'],[c,'']]),'You only multiplied the first term.'],[E([[a*b,'x'],[-a*c,'']]),'Look at the sign of the second term.'],[E([[b,'x'],[a*c,'']]),'Multiply the first term too.']],{line:`= <b>${E([[a*b,'x'],[a*c,'']])}</b>`})],final:{kind:'step'}}},
+words_expr(){const k=R(2,12),m=R(2,9);
+  const L=[
+   {p:`${k} more than a number`,kw:'more than',op:'Add',ans:`n + ${k}`,w:[[`${k} − n`,'"More than" means add.'],[`${k}n`,'That is times.']]},
+   {p:`${k} less than a number`,kw:'less than',op:'Subtract',ans:`n − ${k}`,w:[[`${k} − n`,`Careful! "Less than" flips the order. Start with the number, then take away ${k}.`],[`n + ${k}`,'Less means subtract.']]},
+   {p:`the product of ${k} and a number`,kw:'product',op:'Multiply',ans:`${k}n`,w:[[`n + ${k}`,'Product means multiply.'],[`n ÷ ${k}`,'Product means multiply.']]},
+   {p:`a number divided by ${k}`,kw:'divided by',op:'Divide',ans:`n ÷ ${k}`,w:[[`${k} ÷ n`,`The number comes first, then divide by ${k}.`],[`${k}n`,'Divided means divide.']]},
+   {p:`the sum of a number and ${k}`,kw:'sum',op:'Add',ans:`n + ${k}`,w:[[`${k}n`,'Sum means add.'],[`n − ${k}`,'Sum means add.']]},
+   {p:`${k} subtracted from a number`,kw:'subtracted from',op:'Subtract',ans:`n − ${k}`,w:[[`${k} − n`,'"Subtracted FROM a number" means start with the number.'],[`n + ${k}`,'Subtracted means take away.']]},
+   {p:`the difference of a number and ${k}`,kw:'difference',op:'Subtract',ans:`n − ${k}`,w:[[`${k} − n`,'Keep the order: the number first, then minus.'],[`n + ${k}`,'Difference means subtract.']]},
+   {p:`the quotient of a number and ${k}`,kw:'quotient',op:'Divide',ans:`n ÷ ${k}`,w:[[`${k}n`,'Quotient means divide.'],[`${k} ÷ n`,'Keep the order: the number first.']]},
+   {p:`${k} times a number, increased by ${m}`,kw:'times … increased by',op:'Multiply, then add',ans:`${k}n + ${m}`,w:[[`${k}n − ${m}`,'Increased means add.'],[`${k} + n + ${m}`,'Times means multiply.']]},
+   {p:`twice a number, decreased by ${k}`,kw:'twice … decreased by',op:'Multiply by 2, then subtract',ans:`2n − ${k}`,w:[[`${k} − 2n`,'Start with twice the number, then take away.'],[`2n + ${k}`,'Decreased means subtract.']]}];
+  const t=pick(L),ops=['Add','Subtract','Multiply','Divide','Multiply, then add','Multiply by 2, then subtract'].filter(o=>o!==t.op);
+  return{intro:'Turn the words into math. Use n for "a number".',start:`“${t.p}”`,steps:[
+   S(`The clue words are “${t.kw}”. What do they tell you to do?`,t.op,shuf(ops).slice(0,2).map(o=>[o,`Look at the clue: “${t.kw}”.`])),
+   S('Write it in math:',t.ans,t.w,{line:`<b>${t.ans}</b>`})],final:{kind:'step'}}},
+one_step(){const s=NZ(-9,12),ty=pick(['add','sub','mul','div']);
+  if(ty==='add'){const a=R(2,12),b=s+a;return{start:`x + ${a} = ${f(b)}`,steps:[
+    S('What is happening to x?',`${a} is added to x`,[[`x is multiplied by ${a}`,'There is a + sign, so it is added.'],[`${a} is subtracted from x`,'Look at the sign: it is +.']]),
+    S('What undoes that? Do the opposite to BOTH sides.',`Subtract ${a} from both sides`,[[`Add ${a} to both sides`,'The opposite of + is −.'],[`Divide both sides by ${a}`,'Dividing undoes multiplying. Here '+a+' is added.']],{line:`x + ${a} − ${a} = ${f(b)} − ${a}`}),
+    S(`${f(b)} − ${a} = ?`,`x = ${f(s)}`,[[`x = ${f(b+a)}`,`You added. We subtract ${a}.`],[`x = ${f(-s)}`,'Check the sign.']],{line:`x = <b>${f(s)}</b>`})],final:{kind:'num',label:'x =',value:s},check:`Check: ${f(s)} + ${a} = ${f(b)} ✓`}}
+  if(ty==='sub'){const a=R(2,12),b=s-a;return{start:`x − ${a} = ${f(b)}`,steps:[
+    S('What is happening to x?',`${a} is subtracted from x`,[[`${a} is added to x`,'Look at the sign: it is −.'],[`x is divided by ${a}`,'There is a − sign, so it is subtracted.']]),
+    S('What undoes that? Do the opposite to BOTH sides.',`Add ${a} to both sides`,[[`Subtract ${a} from both sides`,'The opposite of − is +.'],[`Multiply both sides by ${a}`,'Multiplying undoes dividing. Here '+a+' is subtracted.']],{line:`x − ${a} + ${a} = ${f(b)} + ${a}`}),
+    S(`${f(b)} + ${a} = ?`,`x = ${f(s)}`,[[`x = ${f(b-a)}`,`You subtracted. We add ${a}.`],[`x = ${f(-s)}`,'Check the sign.']],{line:`x = <b>${f(s)}</b>`})],final:{kind:'num',label:'x =',value:s},check:`Check: ${f(s)} − ${a} = ${f(b)} ✓`}}
+  if(ty==='mul'){const a=pick([2,3,4,5,6,7,8,9,-2,-3,-4,-5,-6]),b=a*s;return{start:`${T(a)} = ${f(b)}`,steps:[
+    S('What is happening to x?',`x is multiplied by ${f(a)}`,[[`${f(a)} is added to x`,'A number right next to x means multiply.'],[`x is divided by ${f(a)}`,'Right next to x means multiply.']]),
+    S('What undoes that? Do the opposite to BOTH sides.',`Divide both sides by ${f(a)}`,[[`Subtract ${f(a)} from both sides`,'Subtracting undoes adding. x is multiplied here.'],[`Multiply both sides by ${f(a)}`,'The opposite of multiply is divide.']],{line:`x = ${f(b)} ÷ ${P(a)}`}),
+    S(`${f(b)} ÷ ${P(a)} = ?`,`x = ${f(s)}`,[[`x = ${f(-s)}`,'Sign check: '+mulRule(b,a)],[`x = ${f(b-a)}`,'Divide, do not subtract.']],{line:`x = <b>${f(s)}</b>`})],final:{kind:'num',label:'x =',value:s},check:`Check: ${f(a)} × ${P(s)} = ${f(b)} ✓`}}
+  const a=R(2,9),v=a*s;return{start:`${fr('x',a)} = ${f(s)}`,steps:[
+    S('What is happening to x?',`x is divided by ${a}`,[[`x is multiplied by ${a}`,'A fraction bar means divide.'],[`${a} is subtracted from x`,'The fraction bar means divide.']]),
+    S('What undoes that? Do the opposite to BOTH sides.',`Multiply both sides by ${a}`,[[`Divide both sides by ${a}`,'The opposite of divide is multiply.'],[`Add ${a} to both sides`,'Adding undoes subtracting. x is divided here.']],{line:`x = ${f(s)} × ${a}`}),
+    S(`${f(s)} × ${a} = ?`,`x = ${f(v)}`,[[`x = ${f(-v)}`,'Sign check: '+mulRule(s,a)],[`x = ${f(s+a)}`,'Multiply, do not add.']],{line:`x = <b>${f(v)}</b>`})],final:{kind:'num',label:'x =',value:v},check:`Check: ${f(v)} ÷ ${a} = ${f(s)} ✓`}},
+two_step(){const a=pick([2,3,4,5,6,7,8,-2,-3,-4,-5]),s=NZ(-8,10),c=NZ(-15,15),d=a*s+c;
+  return{start:`${E([[a,'x'],[c,'']])} = ${f(d)}`,steps:twoStepSteps(a,c,d,s,true),final:{kind:'num',label:'x =',value:s},check:chk2(a,c,s,d)}},
+multi_dist(){let a,b,c,s,k;do{a=pick([2,3,4,5,-2,-3]);b=NZ(-7,7);c=NZ(-10,10);s=NZ(-6,9);k=a*b+c}while(!k);const d=a*(s+b)+c;
+  return{start:`${f(a)}(${E([[1,'x'],[b,'']])}) ${c>0?'+':'−'} ${ab(c)} = ${f(d)}`,steps:[
+   S('What should we do FIRST?',`Distribute the ${f(a)} into the ( )`,[[undo(b),`The ${ab(b)} is locked inside the parentheses. Open them first by distributing.`],['Divide both sides by x','We never divide by x.']],{say:'Parentheses first: multiply the outside number by each term inside.'}),
+   S(`${P(a)} × x = ${T(a)}. Now ${P(a)} × ${P(b)} = ?`,f(a*b),[[f(b),`Multiply by ${f(a)} too.`],[f(-a*b),'Sign check: '+mulRule(a,b)]],{line:`${E([[a,'x'],[a*b,''],[c,'']])} = ${f(d)}`}),
+   S(`Combine the plain numbers on the left: ${E([[a*b,''],[c,'']])} = ?`,f(k),[[f(a*b-c),"Keep each number's own sign."],[f(-k),'Check the sign.']],{line:`${E([[a,'x'],[k,'']])} = ${f(d)}`}),
+   ...twoStepSteps(a,k,d,s,false)],final:{kind:'num',label:'x =',value:s},check:`Check: ${f(a)}(${f(s)} ${b>0?'+':'−'} ${ab(b)}) ${c>0?'+':'−'} ${ab(c)} = ${f(d)} ✓`}},
+both_sides(){let a,c,g,b,s;do{a=NZ(-6,8);c=NZ(-6,8);g=a-c;b=NZ(-12,12);s=NZ(-7,8)}while(ab(g)<2||a===c);const d=g*s+b;
+  return{start:`${E([[a,'x'],[b,'']])} = ${E([[c,'x'],[d,'']])}`,steps:[
+   S(`x is on BOTH sides. Get rid of the ${T(c)} on the right. How?`,c>0?`Subtract ${T(c)} from both sides`:`Add ${T(-c)} to both sides`,[[c>0?`Add ${T(c)} to both sides`:`Subtract ${T(-c)} from both sides`,'Do the opposite of what is there.'],['Divide both sides by x','We never divide by x. Move x terms by adding or subtracting.']],{say:'Get all the x terms on one side first.'}),
+   S('What is the new equation?',`${E([[g,'x'],[b,'']])} = ${f(d)}`,[[`${E([[a+c,'x'],[b,'']])} = ${f(d)}`,`Left side: ${T(a)} ${c>0?'−':'+'} ${T(ab(c))} = ${T(g)}.`],[`${E([[g,'x'],[b,'']])} = ${E([[2*c,'x'],[d,'']])}`,`The ${T(c)} on the right is gone now.`]],{line:`${E([[g,'x'],[b,'']])} = ${f(d)}`}),
+   ...twoStepSteps(g,b,d,s,true)],final:{kind:'num',label:'x =',value:s},check:`Check: both sides = ${f(a*s+b)} ✓`}},
+word_problems(){let r,fx,s,t;const K=pick(['gym','taxi','tix','save','phone']);
+  const D={gym:[[15,20,25,30],[25,40,50,60],[2,12]],taxi:[[2,3,4],[3,5,6],[3,15]],tix:[[12,15,18,25],[5,8,10],[2,8]],save:[[10,15,20,25],[30,40,60,80],[2,10]],phone:[[5,8,10],[30,35,40,45],[2,9]]}[K];
+  do{r=pick(D[0]);fx=pick(D[1]);s=R(D[2][0],D[2][1])}while(r===fx);t=r*s+fx;
+  const W={gym:[`A gym charges a $${fx} sign-up fee plus $${r} each month. Maya paid $${t} in all. How many months has she been a member?`,'the number of months','month','months'],
+   taxi:[`A taxi charges $${fx} to start, plus $${r} for each mile. Your ride cost $${t}. How many miles did you ride?`,'the number of miles','mile','miles'],
+   tix:[`Concert tickets cost $${r} each, plus one $${fx} service fee for the order. The total was $${t}. How many tickets were bought?`,'the number of tickets','ticket','tickets'],
+   save:[`You have $${fx} saved. You save $${r} every week. How many weeks until you have $${t}?`,'the number of weeks','week','weeks'],
+   phone:[`A phone plan costs $${fx} a month plus $${r} for each GB of data. This month's bill was $${t}. How many GB were used?`,'the number of GB','GB','GB']}[K];
+  return{intro:W[0],start:'',steps:[
+   S('What are we trying to find? That will be x.',W[1],[[`the total, $${t}`,'We already know the total. It is in the story.'],[`the $${fx}`,"That number is given. We want the thing we don't know."]],{line:`x = ${W[1]}`}),
+   S('Which number happens just ONCE (a flat fee or starting amount)?',`$${fx}`,[[`$${r}`,`$${r} happens for EACH ${W[2]}, so it goes with x.`],[`$${t}`,'That is the total. It goes after the = sign.']]),
+   S(`Which number happens for EACH ${W[2]}? (That one goes with x.)`,`$${r}`,[[`$${fx}`,'That one happens just once.'],[`$${t}`,'That is the total.']]),
+   S('Build it: (each × x) + once = total',`${r}x + ${fx} = ${t}`,[[`${fx}x + ${r} = ${t}`,`The number that repeats goes with x. That is ${r}.`],[`${r}x = ${t} + ${fx}`,'The once amount gets added on the LEFT, next to the x part.']],{line:`${r}x + ${fx} = ${t}`}),
+   ...twoStepSteps(r,fx,t,s,false)],final:{kind:'num',label:'x =',value:s,unit:W[3]},check:`Check: ${r} × ${s} + ${fx} = ${t} ✓`}},
+inequality(){const a=pick([2,3,4,5,-2,-3,-4]),s=NZ(-6,8),c=NZ(-10,10),d=a*s+c,sym=pick(['<','>','≤','≥']);
+  const FL={'<':'>','>':'<','≤':'≥','≥':'≤'},r=a<0?FL[sym]:sym,k=d-c;
+  return{start:`${E([[a,'x'],[c,'']])} ${sym} ${f(d)}`,steps:[
+   S(`Solve it like an equation. First undo the ${c>0?'+':'−'} ${ab(c)}.`,undo(c),[[undoWrong(c),'Do the OPPOSITE to both sides.']],{line:`${T(a)} ${sym} ${f(k)}`}),
+   S(`Next, divide both sides by ${f(a)}. Do we flip the sign?`,a<0?'Yes, flip it':'No, keep it',[a<0?['No, keep it',`We are dividing by a NEGATIVE number (${f(a)}). That always flips the sign.`]:['Yes, flip it',`Only flip when you multiply or divide by a negative. ${f(a)} is positive.`]],{say:a<0?'Dividing by a negative flips the sign.':'Positive number, so the sign stays the same.'}),
+   S(`${f(k)} ÷ ${P(a)} = ${f(s)}. So the answer is:`,`x ${r} ${f(s)}`,[[`x ${FL[r]} ${f(s)}`,a<0?'Remember the flip!':'No flip this time. The sign stays.'],[`x ${r} ${f(-s)}`,'Sign check on the number: '+mulRule(k,a)]],{line:`x ${r} <b>${f(s)}</b>`})],
+   final:{kind:'step'},after:numLine(s,r)}},
+slope(){const F=[[1,1],[2,1],[3,1],[-1,1],[-2,1],[-3,1],[1,2],[-1,2],[3,2],[2,3],[-2,3]];let x1,y1,x2,y2,dx,dy;
+  do{const[n,dn]=pick(F),k=R(1,2);dx=dn*k;dy=n*k;x1=R(-6,6-dx);y1=R(-6,6);x2=x1+dx;y2=y1+dy}while(y2<-6||y2>6);
+  if(Math.random()<.4){[x1,x2]=[x2,x1];[y1,y2]=[y2,y1];dx=-dx;dy=-dy}
+  const m=dy/dx;
+  return{start:`(${f(x1)}, ${f(y1)}) and (${f(x2)}, ${f(y2)})`,pic:graph({m,b:y1-m*x1,pts:[[x1,y1],[x2,y2]]}),intro:'Find the slope of the line through these two points.',steps:[
+   S(`Rise = y₂ − y₁ = ${f(y2)} − ${P(y1)} = ?`,f(dy),[[f(y2+y1),'Subtracting: Keep, Change, Change.'],[f(-dy),'Keep the order: second y minus first y.']],{say:'Rise is how much it goes up or down.',line:`rise = ${f(dy)}`}),
+   S(`Run = x₂ − x₁ = ${f(x2)} − ${P(x1)} = ?`,f(dx),[[f(x2+x1),'Subtracting: Keep, Change, Change.'],[f(-dx),'Keep the order: second x minus first x.']],{say:'Run is how much it goes left or right.',line:`run = ${f(dx)}`}),
+   S(`Slope = rise ÷ run = ${f(dy)} ÷ ${P(dx)}. Simplify:`,fracStr(dy,dx),[[fracStr(dx,dy),'Upside down! Rise (the y change) goes on TOP.'],[fracStr(-dy,dx),'Sign check: '+mulRule(dy,dx)]],{line:`m = <b>${fracStr(dy,dx)}</b>`})],final:{kind:'num',label:'slope m =',value:m}}},
+slope_int(){let m,b;do{m=pick([-3,-2,-1,1,2,3]);b=R(-4,4)}while(ab(b)===ab(m));
+  const G=(mm,bb)=>graph({m:mm,b:bb,pts:[[0,bb]],w:150});
+  return{start:`y = ${E([[m,'x'],[b,'']])}`,steps:[
+   S('In y = mx + b, the slope m is the number in front of x. What is the slope?',f(m),[[f(b),'That is b, the number by itself.'],[f(-m),'Keep the sign in front.']],{line:`m = ${f(m)}`}),
+   S('b is the number by itself. The line crosses the y-axis there. Which point is that?',`(0, ${f(b)})`,[[`(${f(b)}, 0)`,'The y-axis goes up and down, so x is 0 there.'],[`(0, ${f(m)})`,'That is the slope, not b.']],{say:b===0?'No number by itself means b = 0.':'',line:`start at (0, ${f(b)})`}),
+   S(`Slope ${f(m)} means: go right 1, then ${m>0?'up':'down'} ${ab(m)}. From (0, ${f(b)}), where do you land?`,`(1, ${f(b+m)})`,[[`(1, ${f(b-m)})`,m>0?'Positive slope goes UP.':'Negative slope goes DOWN.'],[`(${f(m)}, ${f(b+1)})`,'Go RIGHT 1 first, then up or down.']],{line:`next point (1, ${f(b+m)})`}),
+   S('Which graph matches?',G(m,b),[[G(-m,b),'That line tilts the wrong way. Check the sign of the slope.'],[G(m,b===0?2:-b),'That line crosses the y-axis in the wrong spot.']],{line:G(m,b)})],final:{kind:'step'}}},
+literal(){
+  if(Math.random()<.6){const b=pick([2,3,4,5,-2,-3]),m=NZ(-4,4),n=NZ(-6,6),a=-m*b,c=n*b;
+    return{intro:'Solve for y. (Get y alone.) This is how you turn an equation into y = mx + b form.',start:`${E([[a,'x'],[b,'y']])} = ${f(c)}`,steps:[
+     S(`Get the y term alone first. How do we move the ${T(a)}?`,a>0?`Subtract ${T(a)} from both sides`:`Add ${T(-a)} to both sides`,[[a>0?`Add ${T(a)} to both sides`:`Subtract ${T(-a)} from both sides`,'Do the opposite of what is there.'],[`Divide both sides by ${f(b)}`,'Plus and minus come off first, divide last.']],{line:`${T(b,'y')} = ${E([[-a,'x'],[c,'']])}`}),
+     S(`Divide EVERY term by ${f(b)}. What do you get?`,`y = ${E([[m,'x'],[n,'']])}`,[[`y = ${E([[m,'x'],[c,'']])}`,`Divide the ${f(c)} by ${f(b)} too. Every single term.`],[`y = ${E([[-m,'x'],[n,'']])}`,'Sign check on the x term: '+mulRule(-a,b)]],{line:`y = <b>${E([[m,'x'],[n,'']])}</b>`})],final:{kind:'step'}}}
+  const F=pick([
+   {s:'A = lw',v:'w',st:[S('Solve for w. What is happening to w?','w is multiplied by l',[['l is added to w','lw means l times w.']]),S('How do we undo that?','Divide both sides by l',[['Subtract l from both sides','l is multiplied, not added. Undo with divide.']]),S('So w equals:',`w = ${fr('A','l')}`,[[`w = A − l`,'We divide, not subtract.'],[`w = Al`,'Divide, do not multiply.']],{line:`w = ${fr('A','l')}`})]},
+   {s:'d = rt',v:'t',st:[S('Solve for t. What is happening to t?','t is multiplied by r',[['r is added to t','rt means r times t.']]),S('How do we undo that?','Divide both sides by r',[['Subtract r from both sides','r is multiplied, not added.']]),S('So t equals:',`t = ${fr('d','r')}`,[[`t = ${fr('r','d')}`,'d is the one being divided. It goes on top.'],[`t = d − r`,'We divide, not subtract.']],{line:`t = ${fr('d','r')}`})]},
+   {s:'y = mx + b',v:'x',st:[S('Solve for x. What comes off first?','The + b',[['The m','Plus and minus come off first, multiply last.']]),S('How do we undo the + b?','Subtract b from both sides',[['Add b to both sides','Do the opposite.']],{line:'y − b = mx'}),S('Now undo the m. So x equals:',`x = ${fr('y − b','m')}`,[[`x = ${fr('y','m')} − b`,'Divide the WHOLE side by m, not just y.'],[`x = m(y − b)`,'Divide, do not multiply.']],{line:`x = ${fr('y − b','m')}`})]},
+   {s:'P = 2l + 2w',v:'l',st:[S('Solve for l. What comes off first?','The + 2w',[['The 2 in front of l','Plus and minus come off first.']]),S('How do we undo the + 2w?','Subtract 2w from both sides',[['Divide both sides by 2w','2w is added, so subtract it.']],{line:'P − 2w = 2l'}),S('Now divide by 2. So l equals:',`l = ${fr('P − 2w','2')}`,[[`l = ${fr('P','2')} − 2w`,'Divide the WHOLE side by 2.'],[`l = 2(P − 2w)`,'Divide, do not multiply.']],{line:`l = ${fr('P − 2w','2')}`})]}]);
+  return{intro:`Solve the formula for ${F.v}. Same moves as a regular equation, just with letters.`,start:F.s,steps:F.st,final:{kind:'step'}}},
+func_eval(){const a=pick([1,2,-1,3]),b=NZ(-6,6),c=NZ(-9,9),k=NZ(-4,4),v=a*k*k+b*k+c;
+  const lead=a===1?'':a===-1?'−':f(a),sub=`${lead}(${f(k)})² ${b<0?'−':'+'} ${ab(b)}(${f(k)}) ${c<0?'−':'+'} ${ab(c)}`;
+  return{intro:`Find f(${f(k)}).`,start:`f(x) = ${E([[a,'x²'],[b,'x'],[c,'']])}`,steps:[
+   S(`f(${f(k)}) means: put ${f(k)} in for EVERY x. Which is right?`,sub,[[`${lead}(${f(k)})² ${b<0?'−':'+'} ${ab(b)}x ${c<0?'−':'+'} ${ab(c)}`,'Replace EVERY x, not just the first one.'],[`${f(k)}(${E([[a,'x²'],[b,'x'],[c,'']])})`,'f(x) is a name, not multiplication. Swap the number in for x.']],{line:sub}),
+   S(`Exponents first: (${f(k)})² = ?`,f(k*k),[[f(-k*k),'Negative times negative is positive. (−3)² = 9.'],[f(2*k),'Squared means times itself, not times 2.']]),
+   S(`Now multiply: ${f(a)} × ${k*k} and ${f(b)} × ${P(k)}`,`${f(a*k*k)} and ${f(b*k)}`,[[`${f(a*k*k)} and ${f(-b*k)}`,'Sign check on the second one: '+mulRule(b,k)],[`${f(a+k*k)} and ${f(b+k)}`,'Multiply, do not add.']],{line:E([[a*k*k,''],[b*k,''],[c,'']])}),
+   S(`Add it up: ${E([[a*k*k,''],[b*k,''],[c,'']])} = ?`,`f(${f(k)}) = ${f(v)}`,[[`f(${f(k)}) = ${f(a*k*k-b*k+c)}`,'Keep each sign.'],[`f(${f(k)}) = ${f(v+2)}`,'Add again carefully.']],{line:`f(${f(k)}) = <b>${f(v)}</b>`})],final:{kind:'num',label:`f(${f(k)}) =`,value:v}}},
+line_equation(){let m,x1,y1,dx,b;do{m=NZ(-3,3);x1=NZ(-4,4);dx=R(1,3);y1=R(-5,5);b=y1-m*x1}while(x1+dx===0||ab(b)>9||Math.abs(y1+m*dx)>8);const x2=x1+dx,y2=y1+m*dx;
+  return{intro:'Write the equation of the line through these two points, in y = mx + b form.',start:`(${f(x1)}, ${f(y1)}) and (${f(x2)}, ${f(y2)})`,pic:graph({Rg:9,m,b,pts:[[x1,y1],[x2,y2]]}),steps:[
+   S(`Step 1, slope: (${f(y2)} − ${P(y1)}) ÷ (${f(x2)} − ${P(x1)}) = ?`,`m = ${f(m)}`,[[`m = ${fracStr(dx,m*dx)}`,'Upside down! The y change goes on top.'],[`m = ${f(-m)}`,'Keep the order: second minus first, top and bottom.']],{line:`m = ${f(m)}`}),
+   S(`Step 2, find b. Put m and the first point into y = mx + b: ${f(y1)} = ${f(m)}(${f(x1)}) + b. What is ${f(m)} × ${P(x1)}?`,f(m*x1),[[f(-m*x1),'Sign check: '+mulRule(m,x1)],[f(m+x1),'Multiply, do not add.']],{line:`${f(y1)} = ${f(m*x1)} + b`}),
+   S(`Solve: ${f(y1)} = ${f(m*x1)} + b. So b = ?`,`b = ${f(b)}`,[[`b = ${f(y1+m*x1)}`,`Subtract ${f(m*x1)} from both sides.`],[`b = ${f(-b)}`,'Check the sign.']],{line:`b = ${f(b)}`}),
+   S('Step 3, put it together:',`y = ${E([[m,'x'],[b,'']])}`,[[`y = ${E([[b,'x'],[m,'']])}`,'m goes with x. b stands alone.'],[`y = ${E([[m,'x'],[-b,'']])}`,'Check the sign of b.']],{line:`<b>y = ${E([[m,'x'],[b,'']])}</b>`})],final:{kind:'step'}}},
+sys_sub(){let m1,m2,b1,b2,x0,y0,g;do{m1=NZ(-4,4);m2=NZ(-4,4);g=m1-m2;x0=NZ(-4,4);y0=R(-6,6);b1=y0-m1*x0;b2=y0-m2*x0}while(ab(g)<2||!b1||ab(b1)>12||ab(b2)>12);
+  const E1=E([[m1,'x'],[b1,'']]),E2=E([[m2,'x'],[b2,'']]);
+  return{intro:'Solve the system. Find the point where the two lines cross.',start:`y = ${E1}<br>y = ${E2}`,steps:[
+   S('Both equations say "y = ...". So the two right sides must be equal. Which equation do we get?',`${E1} = ${E2}`,[[`${E1} = 0`,'Set the two right sides equal to each other.'],[`${E1} = y + ${E2}`,'Just set them equal. y drops out.']],{say:'That is substitution: swap one side in for y.',line:`${E1} = ${E2}`}),
+   S(`Get the x terms together. How do we move the ${T(m2)} on the right?`,m2>0?`Subtract ${T(m2)} from both sides`:`Add ${T(-m2)} to both sides`,[[m2>0?`Add ${T(m2)} to both sides`:`Subtract ${T(-m2)} from both sides`,'Do the opposite of what is there.']],{line:`${E([[g,'x'],[b1,'']])} = ${f(b2)}`}),
+   ...twoStepSteps(g,b1,b2,x0,false),
+   S(`Now find y. Put x = ${f(x0)} into y = ${E1}. y = ?`,`y = ${f(y0)}`,[[`y = ${f(-y0===y0?y0+3:-y0)}`,`Work it out: ${f(m1)} × ${P(x0)} = ${f(m1*x0)}, then ${b1<0?'−':'+'} ${ab(b1)}.`],[`y = ${f(y0+2)}`,'Check your arithmetic.']],{line:`y = <b>${f(y0)}</b>`}),
+   S('So the solution (where the lines cross) is:',`(${f(x0)}, ${f(y0)})`,[[`(${f(y0)}, ${f(x0)})`,'x comes first, then y.'],[`(${f(-x0)}, ${f(y0)})`,'Check x.']])],final:{kind:'step'},after:graph({Rg:8,lines:[[m1,b1],[m2,b2]],pts:[[x0,y0]]})}},
+sys_elim(){let a1,a2,b,x0,y0;do{a1=R(1,4);a2=R(1,3);b=R(1,4);x0=NZ(-5,5);y0=NZ(-5,5)}while(a1+a2<2);const c1=a1*x0+b*y0,c2=a2*x0-b*y0,s=a1+a2;
+  const st=[
+   S(`Look at the y terms: ${T(b,'y')} and ${T(-b,'y')}. What happens if we ADD the two equations?`,'The y terms cancel out',[['The x terms cancel out',`${T(a1)} + ${T(a2)} = ${T(s)}. They don't cancel.`],['Nothing cancels',`${T(b,'y')} plus ${T(-b,'y')} is 0.`]],{say:'That is elimination: add the equations so one letter disappears.'}),
+   S('Add straight down, left sides and right sides:',`${T(s)} = ${f(c1+c2)}`,[[`${T(s)} = ${f(c1-c2)}`,`Add the right sides: ${f(c1)} + ${P(c2)}.`],[`${T(a1-a2)} = ${f(c1+c2)}`,'Add the x terms.']],{line:`${T(s)} = ${f(c1+c2)}`}),
+   S(`Divide both sides by ${s}:`,`x = ${f(x0)}`,[[`x = ${f(-x0)}`,'Sign check.'],[`x = ${f(c1+c2-s)}`,'Divide, do not subtract.']],{line:`x = <b>${f(x0)}</b>`}),
+   S(`Put x = ${f(x0)} into the first equation: ${f(a1*x0)} + ${T(b,'y')} = ${f(c1)}. So ${T(b,'y')} = ?`,`${T(b,'y')} = ${f(b*y0)}`,[[`${T(b,'y')} = ${f(c1+a1*x0)}`,`Move the ${f(a1*x0)}: do the opposite to both sides.`],[`${T(b,'y')} = ${f(-b*y0)}`,'Sign check.']],{line:`${T(b,'y')} = ${f(b*y0)}`})];
+  if(b>1)st.push(S(`Divide by ${b}:`,`y = ${f(y0)}`,[[`y = ${f(-y0)}`,'Sign check.'],[`y = ${f(b*y0-b)}`,'Divide, do not subtract.']],{line:`y = <b>${f(y0)}</b>`}));
+  st.push(S('So the solution is:',`(${f(x0)}, ${f(y0)})`,[[`(${f(y0)}, ${f(x0)})`,'x comes first, then y.'],[`(${f(x0)}, ${f(-y0)})`,'Check y.']]));
+  return{intro:'Solve the system by elimination.',start:`${E([[a1,'x'],[b,'y']])} = ${f(c1)}<br>${E([[a2,'x'],[-b,'y']])} = ${f(c2)}`,steps:st,final:{kind:'step'},check:`Check: ${f(a1)}(${f(x0)}) + ${b}(${f(y0)}) = ${f(c1)} ✓ and ${f(a2)}(${f(x0)}) − ${b}(${f(y0)}) = ${f(c2)} ✓`}},
+exponents(){const mono=(c,n)=>`${c===1?'':c}x${n===1?'':'<sup>'+n+'</sup>'}`,ty=pick(['mul','pow','div']),c1=R(2,6),c2=R(2,6),m=R(2,7),n=R(2,6);
+  if(ty==='mul')return{intro:'Simplify.',start:`(${mono(c1,m)})(${mono(c2,n)})`,steps:[
+    S(`Multiply the numbers in front: ${c1} × ${c2} = ?`,''+(c1*c2),[[''+(c1+c2),'Multiply, do not add.'],[''+(c1*c2+c1),'Check the multiplication.']]),
+    S('Same base x, and we are MULTIPLYING. What happens to the exponents?','Add them',[['Multiply them',`x<sup>2</sup> · x<sup>3</sup> = (x·x)(x·x·x) = x<sup>5</sup>. Multiplying means ADD the exponents.`],['Subtract them','Subtract is for dividing.']]),
+    S('So the answer is:',mono(c1*c2,m+n),[[mono(c1*c2,m*n),'Add the exponents when multiplying.'],[mono(c1+c2,m+n),'Multiply the front numbers.'],[mono(c1*c2,m+n+1),'Add the exponents carefully.']],{line:`<b>${mono(c1*c2,m+n)}</b>`})],final:{kind:'step'}};
+  if(ty==='pow'){const a=R(2,3),k=R(2,3);return{intro:'Simplify.',start:`(${mono(a,m)})<sup>${k}</sup>`,steps:[
+    S(`The outside ${k} is an exponent on EVERYTHING inside. ${a}<sup>${k}</sup> = ?`,''+a**k,[[''+a*k,`Exponent means multiply ${a} by itself ${k} times, not ${a} × ${k}.`],[''+a,'The '+a+' gets raised to the power too.']]),
+    S('Power of a power: (x<sup>'+m+'</sup>)<sup>'+k+'</sup>. What happens to the exponents?','Multiply them',[['Add them',`(x<sup>${m}</sup>)<sup>${k}</sup> means x<sup>${m}</sup> written ${k} times. That is ${m} × ${k}.`]]),
+    S('So the answer is:',mono(a**k,m*k),[[mono(a*k,m*k),'Raise the front number to the power.'],[mono(a**k,m+k),'Power of a power: multiply the exponents.'],[mono(a,m*k),'The front number gets the exponent too.'],[mono(a**k,m*k+1),'Multiply the exponents carefully.']],{line:`<b>${mono(a**k,m*k)}</b>`})],final:{kind:'step'}}}
+  return{intro:'Simplify.',start:fr(mono(c1*c2,m+n),mono(c1,n)),steps:[
+    S(`Divide the numbers: ${c1*c2} ÷ ${c1} = ?`,''+c2,[[''+(c1*c2-c1),'Divide, do not subtract.'],[''+(c2+1),'Check the division.']]),
+    S('Same base x, and we are DIVIDING. What happens to the exponents?','Subtract them',[['Divide them','Dividing powers means SUBTRACT the exponents (top minus bottom).'],['Add them','Add is for multiplying.']]),
+    S('So the answer is:',mono(c2,m),[[mono(c2,m+2*n),'Subtract the exponents when dividing.'],[mono(c1,m),'Check the number in front.']],{line:`<b>${mono(c2,m)}</b>`})],final:{kind:'step'}}},
+foil(){let a,b;do{a=NZ(-7,7);b=NZ(-7,7)}while(!(a+b)||a===b);const sg=n=>n<0?'− '+(-n):'+ '+n,ans=E([[1,'x²'],[a+b,'x'],[a*b,'']]);
+  return{intro:'Multiply it out. FOIL = First, Outer, Inner, Last.',start:`(x ${sg(a)})(x ${sg(b)})`,steps:[
+   S('First: x × x = ?','x²',[['2x','x times x is x squared, not 2x.'],['x','x times x is x².']]),
+   S(`Outer: x × ${P(b)} = ?`,T(b),[[T(-b),'Keep the sign.'],[f(b),'Keep the x.']]),
+   S(`Inner: ${P(a)} × x = ?`,T(a),[[T(-a),'Keep the sign.'],[f(a),'Keep the x.']]),
+   S(`Last: ${P(a)} × ${P(b)} = ?`,f(a*b),[[f(-a*b),'Sign check: '+mulRule(a,b)],[f(a+b),'Multiply, do not add.']],{line:E([[1,'x²'],[b,'x'],[a,'x'],[a*b,'']])}),
+   S(`Combine the middle (like) terms: ${E([[b,'x'],[a,'x']])} = ?`,T(a+b),[[T(a*b),'Add them, do not multiply.'],[T(-(a+b)),'Check the sign.']]),
+   S('So the answer is:',ans,[[E([[1,'x²'],[a*b,'']]),"Don't drop the middle term (Outer + Inner)."],[E([[1,'x²'],[a+b,'x'],[-a*b,'']]),'Check the sign of the last number.'],[E([[1,'x²'],[a*b,'x'],[a+b,'']]),'The middle term is the SUM, the last is the PRODUCT.']],{line:`= <b>${ans}</b>`})],final:{kind:'step'}}},
+factor(){let p,q;do{p=NZ(-8,8);q=NZ(-8,8)}while(!(p+q)||p===q);const sg=n=>n<0?'− '+(-n):'+ '+n,b=p+q,c=p*q;
+  return{intro:'Factor it.',start:E([[1,'x²'],[b,'x'],[c,'']]),steps:factorSteps(p,q).concat([
+   S('So it factors as:',`(x ${sg(p)})(x ${sg(q)})`,[[`(x ${sg(-p)})(x ${sg(-q)})`,'FOIL it back: the middle term comes out with the wrong sign.'],[`(x ${sg(p)})(x ${sg(-q)})`,'FOIL it back: the last number comes out wrong.']],{line:`= <b>(x ${sg(p)})(x ${sg(q)})</b>`})]),final:{kind:'step'},check:`Check by FOIL: (x ${sg(p)})(x ${sg(q)}) = ${E([[1,'x²'],[b,'x'],[c,'']])} ✓`}},
+quad_solve(){let p,q;do{p=NZ(-8,8);q=NZ(-8,8)}while(!(p+q)||p===q);const sg=n=>n<0?'− '+(-n):'+ '+n;
+  return{intro:'Solve for x.',start:`${E([[1,'x²'],[p+q,'x'],[p*q,'']])} = 0`,steps:factorSteps(p,q).concat([
+   S('Write it factored:',`(x ${sg(p)})(x ${sg(q)}) = 0`,[[`(x ${sg(-p)})(x ${sg(-q)}) = 0`,'Use the two numbers exactly as they are.']],{line:`(x ${sg(p)})(x ${sg(q)}) = 0`}),
+   S('Zero product rule: if two things multiply to 0, one of them must be 0. So:',`x ${sg(p)} = 0 or x ${sg(q)} = 0`,[['x = 0','x itself does not have to be 0. Each ( ) can be 0.'],[`x ${sg(p)} = x ${sg(q)}`,'Set EACH one equal to 0.']],{line:`x ${sg(p)} = 0 &nbsp;or&nbsp; x ${sg(q)} = 0`}),
+   S('Solve each one. The answers are:',`x = ${f(-p)} or x = ${f(-q)}`,[[`x = ${f(p)} or x = ${f(q)}`,`The sign flips when you solve: x ${sg(p)} = 0 means x = ${f(-p)}.`],[`x = ${f(-p)} or x = ${f(q)}`,'Check the second one.']],{line:`<b>x = ${f(-p)} or x = ${f(-q)}</b>`})]),final:{kind:'step'}}}
+
+};
+/*GEN-END*/
+
+const SK=[
+ {u:'Unit: Solving equations and inequalities',id:'two_step',n:'Two-step equations',d:'3x + 5 = 20',L:['Undo in reverse order: + and − first, × and ÷ last.','Whatever you do to one side, do to the other side.','Check by putting your answer back in.']},
+ {u:'Unit: Solving equations and inequalities',id:'multi_dist',n:'Equations with parentheses',d:'2(x + 3) − 4 = 10',L:['Distribute first to open the parentheses.','Combine the plain numbers on each side.','Then it is a two-step equation.']},
+ {u:'Unit: Solving equations and inequalities',id:'both_sides',n:'x on both sides',d:'5x + 2 = 3x + 10',L:['Move the x terms to one side by adding or subtracting.','Then it is a two-step equation.','Never divide by x.']},
+ {u:'Unit: Solving equations and inequalities',id:'literal',n:'Solving for a letter',d:'3x + 2y = 8, solve for y',L:['Treat the other letters like numbers.','Same moves as any equation: undo + and − first, then × and ÷.','When you divide, divide EVERY term.']},
+ {u:'Unit: Solving equations and inequalities',id:'word_problems',n:'Word problems',d:'Fees, rides, tickets',L:['x is the thing you do not know.','The number that happens once is added on.','The number that happens EACH time goes with x.','(each × x) + once = total.']},
+ {u:'Unit: Solving equations and inequalities',id:'inequality',n:'Solving inequalities',d:'−2x + 3 > 9',L:['Solve just like an equation.','One new rule: multiply or divide by a NEGATIVE, flip the sign.','Graph it: open dot for < or >, filled dot for ≤ or ≥.']},
+ {u:'Unit: Functions and lines',id:'func_eval',n:'Function notation f(x)',d:'f(x) = x² − 3x + 2, find f(−2)',L:['f(x) is a name, not multiplication.','f(−2) means: put −2 in for EVERY x.','Use parentheses. Exponents first: (−2)² = 4.']},
+ {u:'Unit: Functions and lines',id:'slope',n:'Slope from two points',d:'(1, 2) and (3, 8)',L:['Slope = rise ÷ run.','Rise = y₂ − y₁ (up/down). Run = x₂ − x₁ (left/right).','Rise goes on TOP.']},
+ {u:'Unit: Functions and lines',id:'slope_int',n:'Graphing y = mx + b',d:'y = 2x − 1',L:['m is the slope: the number in front of x.','b is where the line crosses the y-axis.','Start at (0, b). Then go right 1 and up m (down if m is negative).']},
+ {u:'Unit: Functions and lines',id:'line_equation',n:'Equation of a line',d:'Through (1, 3) and (3, 7)',L:['Step 1: find the slope m.','Step 2: put m and one point into y = mx + b and solve for b.','Step 3: write y = mx + b.']},
+ {u:'Unit: Systems of equations',id:'sys_sub',n:'Systems: substitution',d:'y = 2x + 1 and y = −x + 7',L:['A system is two equations. The answer is the point where both are true (where the lines cross).','If both say y = ..., set the right sides equal.','Solve for x, then plug x back in to get y.','Answer as a point (x, y).']},
+ {u:'Unit: Systems of equations',id:'sys_elim',n:'Systems: elimination',d:'2x + y = 7 and x − y = 2',L:['Add the two equations so one letter cancels.','Solve for the letter that is left.','Plug it back in to find the other one.']},
+ {u:'Unit: Exponents, polynomials and factoring',id:'exponents',n:'Exponent rules',d:'(3x⁴)(2x⁵)',L:['Multiplying, same base: ADD exponents.','Dividing, same base: SUBTRACT exponents.','Power of a power: MULTIPLY exponents.','The numbers in front get multiplied (or divided) normally.']},
+ {u:'Unit: Exponents, polynomials and factoring',id:'foil',n:'Multiplying binomials (FOIL)',d:'(x + 3)(x − 5)',L:['F O I L: First, Outer, Inner, Last.','Combine the two middle terms.','Watch the signs on every multiply.']},
+ {u:'Unit: Exponents, polynomials and factoring',id:'factor',n:'Factoring trinomials',d:'x² + 5x + 6',L:['Find two numbers that MULTIPLY to the last number and ADD to the middle number.','Those two numbers go in the parentheses: (x + _)(x + _).','Check by FOILing back.']},
+ {u:'Unit: Exponents, polynomials and factoring',id:'quad_solve',n:'Solving quadratics by factoring',d:'x² − x − 12 = 0',L:['Make one side 0, then factor.','Zero product rule: one of the ( ) must equal 0.','Solve each one. You usually get TWO answers.']},
+ {u:'Brush-up: only if a step keeps tripping her up',id:'int_add',n:'Adding negatives',d:'−7 + 3',L:['Same signs: add the sizes, keep the sign.','Different signs: subtract the sizes.','The answer takes the sign of the number farther from zero.']},
+ {u:'Brush-up: only if a step keeps tripping her up',id:'int_sub',n:'Subtracting negatives',d:'5 − (−3)',L:['Turn subtraction into adding: Keep, Change, Change.','Keep the first number. Change − to +. Change the sign of the second number.','Then add like normal.']},
+ {u:'Brush-up: only if a step keeps tripping her up',id:'like_terms',n:'Combining like terms',d:'3x + 2 + 5x − 7',L:['Like terms have the same letter (x with x, numbers with numbers).','Each term keeps the sign in front of it.','Add the x terms. Add the numbers. They stay separate.']},
+ {u:'Brush-up: only if a step keeps tripping her up',id:'distribute',n:'Distributing',d:'3(2x + 4)',L:['The number outside multiplies EVERY term inside.','Watch signs: negative × negative = positive.','The most common mistake is forgetting the second term.']},
+ {u:'Brush-up: only if a step keeps tripping her up',id:'words_expr',n:'Words into math',d:'"5 less than a number"',L:['Look for the clue words.','more than, sum, increased = add. less than, difference, decreased = subtract.','product, times, twice = multiply. quotient, divided by = divide.','"Less than" and "subtracted from" flip the order.']},
+ {u:'Brush-up: only if a step keeps tripping her up',id:'one_step',n:'One-step equations',d:'x + 4 = 9',L:['Goal: get x alone.','Ask: what is happening to x?','Undo it by doing the OPPOSITE to both sides.','Check by putting your answer back in.']}
+];
+const byId=Object.fromEntries(SK.map(s=>[s.id,s]));
+const KEY='algebracoach_v1';
+let ST={};try{ST=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){ST={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
+const rec=id=>ST[id]||(ST[id]={lvl:0,tw:0,ss:0,miss:0,done:false,n:0,ok:0,hints:0,last:0});
+const $=id=>document.getElementById(id);
+const PRAISE=['Nice work.','Yes! That is it.','Exactly right.','You got it.','Good thinking.','Right on.'];
+
+function show(v){for(const s of ['home','work','prog'])$(s).classList.toggle('show',s===v);$('navHome').classList.toggle('on',v==='home');$('navProg').classList.toggle('on',v==='prog');window.scrollTo(0,0)}
+const status=r=>r.done?['m','★','Mastered']:r.lvl===2?['l2','3','On my own']:r.lvl===1?['l1','2','Doing it together']:['','1',r.n?'Example':'New'];
+
+function renderHome(){
+  let h='',u='';
+  for(const s of SK){if(s.u!==u){if(u)h+='</div>';u=s.u;h+=`<div class="unit">${u}</div><div class="skills">`}
+    const r=rec(s.id),[c,b,t]=status(r);h+=`<button class="sk" data-id="${s.id}"><span class="badge ${c}">${b}</span><span><b>${s.n}</b><span>${s.d} · ${t}</span></span></button>`}
+  $('units').innerHTML=h+'</div>';
+}
+$('units').addEventListener('click',e=>{const b=e.target.closest('.sk');if(b)openSkill(b.dataset.id)});
+$('nextUp').onclick=()=>{let best=null,t=0;for(const s of SK){const r=rec(s.id);if(r.last>t&&!r.done){t=r.last;best=s.id}}if(!best)best=(SK.find(s=>!rec(s.id).done)||SK[0]).id;openSkill(best)};
+$('navHome').onclick=()=>{renderHome();show('home')};
+$('navProg').onclick=()=>{renderProg();show('prog')};
+
+let C=null;
+function openSkill(id,mode){
+  const r=rec(id),s=byId[id];
+  $('skTitle').textContent=s.n;
+  $('lessonList').innerHTML=s.L.map(x=>`<li>${x}</li>`).join('');
+  $('lesson').open=r.lvl===0;
+  mode=mode||(r.lvl===0?'watch':r.lvl===1?'with':'solo');
+  C={id,mode,p:GEN[id](),si:0,wrong:0,hints:0,phase:'steps'};
+  r.last=Date.now();save();
+  show('work');draw();
+}
+function setMode(m){C.mode=m;C.si=0;C.wrong=0;C.hints=0;C.phase='steps';draw()}
+const MODES=[['watch','Show me an example'],['with','Do it with me'],['solo','On my own']];
+
+function boardHTML(lines){
+  const p=C.p;let h='';
+  if(p.intro)h+=`<div class="story">${p.intro}</div>`;
+  if(p.start)h+=`<div class="prob">${p.start}</div>`;
+  if(p.pic)h+=`<div class="prob">${p.pic}</div>`;
+  h+=`<div class="lines">${lines.map((l,i)=>`<div class="ln${i===lines.length-1&&C.mode==='watch'?' new':''}">${l}</div>`).join('')}</div>`;
+  return h;
+}
+const linesUpTo=n=>C.p.steps.slice(0,n).map(s=>s.line).filter(Boolean);
+const spk='<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
+const qHTML=t=>`<div class="q"><div class="txt">${t}</div><button class="say" data-say aria-label="Read it to me">${spk}</button></div>`;
+
+function draw(){
+  $('modes').innerHTML=MODES.map(([k,t])=>`<button class="mode${C.mode===k?' on':''}" data-m="${k}">${t}</button>`).join('');
+  const p=C.p,last=p.steps.length,fin=p.final.kind;
+  let lines=[],co='';
+  if(C.mode==='watch'){
+    lines=linesUpTo(C.si);
+    if(C.si<last){const s=p.steps[C.si];
+      co=qHTML(s.q)+`<div class="opts">${s.opts.map(o=>`<button class="opt${o.ok?' shown':''}" disabled>${o.t}</button>`).join('')}</div>`+
+      `<div class="fb show info">The right move is in green.${s.say?' '+s.say:''}</div><div class="row"><button class="btn pri" data-act="wnext">Next step</button><span class="streak">Step ${C.si+1} of ${last}</span></div>`;
+    }else{
+      lines=linesUpTo(last);if(p.check)lines.push(`<span class="chk">${p.check}</span>`);if(p.after)lines.push(p.after);
+      co=qHTML(fin==='num'?`Done! ${p.final.label} ${fmt(p.final.value)}${p.final.unit?' '+p.final.unit:''}.`:'Done! That is the whole thing, step by step.')+
+      `<div class="row"><button class="btn pri" data-act="towith">Now try one with me</button><button class="btn" data-act="wagain">Another example</button></div>`;
+    }
+  }else if(C.mode==='with'){
+    lines=linesUpTo(C.si);
+    if(C.phase==='steps'){const s=p.steps[C.si];
+      co=qHTML(s.q)+`<div class="opts">${s.opts.map((o,i)=>`<button class="opt" data-o="${i}">${o.t}</button>`).join('')}</div><div class="fb" id="fb"></div><div class="row" id="after"><span class="streak">Step ${C.si+1} of ${last}</span></div>`;
+    }else if(C.phase==='final'){co=qHTML(`Last step: what is the answer?`)+padHTML()}
+    else co=doneHTML(lines);
+  }else{
+    lines=C.phase==='done'?linesUpTo(last):linesUpTo(C.hints);
+    if(C.phase==='done')co=doneHTML(lines);
+    else if(fin==='num'){co=qHTML(`Solve it on your own. Use scratch paper if you want.${C.hints?'':' Stuck? Tap Hint to see one step.'}`)+padHTML(true)}
+    else{const s=p.steps[last-1];
+      if(C.hints>=last-1)lines=linesUpTo(last-1);
+      co=qHTML(s.q+(C.hints<last-1?' (Tap Hint to see the steps one at a time.)':''))+`<div class="opts">${s.opts.map((o,i)=>`<button class="opt" data-so="${i}">${o.t}</button>`).join('')}</div><div class="fb" id="fb"></div><div class="row">${C.hints<last-1?'<button class="btn" data-act="hint">Hint: show me the next step</button>':''}<button class="btn" data-act="towith">Walk me through it</button></div>`}
+  }
+  $('board').innerHTML=boardHTML(lines);
+  $('coach').innerHTML=co;
+}
+function fmt(v){if(Number.isInteger(v))return f(v);for(let q=2;q<=12;q++){const p=Math.round(v*q);if(ab(p/q-v)<1e-9)return fracStr(p,q)}return f(+v.toFixed(2))}
+function padHTML(solo){
+  const p=C.p.final;
+  return `<div class="ansrow">${p.label} <span class="ansbox" id="ans"></span>${p.unit?`<span style="font-size:18px;font-weight:400">${p.unit}</span>`:''}</div>
+  <div class="pad">${['7','8','9','⌫','4','5','6','−','1','2','3','/','0','.'].map(k=>`<button data-k="${k}">${k}</button>`).join('')}<button class="chkb" data-act="check">Check</button></div>
+  <div class="fb" id="fb"></div>
+  <div class="row">${solo?`<button class="btn" data-act="hint" ${C.hints>=C.p.steps.length?'disabled':''}>Hint: show me the next step</button><button class="btn" data-act="towith">Walk me through it</button>`:''}</div>`;
+}
+function doneHTML(){
+  const r=rec(C.id),p=C.p;let msg=pick(PRAISE);
+  if(C.note)msg+=' '+C.note;
+  let extra='';if(p.check)extra+=`<div class="ln chk" style="margin-top:8px">${p.check}</div>`;if(p.after)extra+=`<div style="margin-top:8px">${p.after}</div>`;
+  return qHTML(msg)+extra+`<div class="row"><button class="btn pri" data-act="next">Next problem</button><span class="streak">${r.done?'★ Mastered. Keep it fresh!':r.lvl===2?`On your own: ${r.ss} of 3 in a row without hints`:r.lvl===1?`Together: ${r.tw} of 2 done smoothly`:''}</span></div>`;
+}
+function fb(t,cls){const e=$('fb');if(!e)return;e.className='fb show '+cls;e.innerHTML=t}
+
+function finish(solo){
+  const r=rec(C.id);r.n++;r.ok++;C.note='';
+  if(solo){r.hints+=C.hints;
+    if(!C.hints){r.ss++;r.miss=0;if(r.ss>=3&&!r.done){r.done=true;C.note='Three in a row on your own. This topic is mastered!'}}
+    else{r.ss=0;C.note='Next time, try it with fewer hints.'}}
+  else{if(C.wrong<=1)r.tw++;
+    if(r.lvl<=1&&r.tw>=2){r.lvl=2;C.note='You are ready to try one on your own. Hints are always there.'}}
+  if(r.lvl===0)r.lvl=1;
+  r.last=Date.now();save();C.phase='done';draw();
+}
+function missSolo(){
+  const r=rec(C.id);r.n++;r.ss=0;r.miss++;
+  if(r.miss>=2&&r.lvl===2){r.lvl=1;r.tw=0;r.miss=0}
+  save();
+}
+const parse=s=>{s=s.replace(/−/g,'-');if(!s||s==='-')return NaN;if(s.includes('/')){const[a,b]=s.split('/');return +b?(+a)/(+b):NaN}return +s};
+
+$('modes').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)setMode(b.dataset.m)});
+$('coach').addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.hasAttribute('data-say'))return speak(t.closest('.q').querySelector('.txt').innerHTML);
+  const act=t.dataset.act,p=C.p,last=p.steps.length;
+  if(t.dataset.k!==undefined){const a=$('ans');let v=a.textContent;const k=t.dataset.k;
+    if(k==='⌫')v=v.slice(0,-1);else if(k==='−'){v=v.startsWith('−')?v.slice(1):'−'+v}else if(v.length<8)v+=k;a.textContent=v;return}
+  if(act==='wnext'){C.si++;if(C.si>=last){const r=rec(C.id);if(r.lvl===0){r.lvl=1;save()}}return draw()}
+  if(act==='wagain'){C.p=GEN[C.id]();C.si=0;return draw()}
+  if(act==='towith'){const r=rec(C.id);if(r.lvl===0){r.lvl=1;save()}C.mode='with';C.si=0;C.wrong=0;C.phase='steps';if(C.solved)C.p=GEN[C.id]();C.solved=false;return draw()}
+  if(act==='next'){C.p=GEN[C.id]();C.si=0;C.wrong=0;C.hints=0;C.phase='steps';const r=rec(C.id);C.mode=r.lvl===2||r.done?'solo':'with';return draw()}
+  if(act==='hint'){C.hints++;return draw()}
+  if(t.dataset.o!==undefined){const s=p.steps[C.si],o=s.opts[+t.dataset.o];
+    if(o.ok){t.classList.add('ok');for(const b of $('coach').querySelectorAll('.opt'))b.disabled=true;
+      fb(`${pick(PRAISE)}${s.say?' '+s.say:''}`,'good');
+      if(s.line){$('board').querySelector('.lines').insertAdjacentHTML('beforeend',`<div class="ln new">${s.line}</div>`)}
+      $('after').innerHTML=`<button class="btn pri" data-act="snext">${C.si+1<last?'Next step':p.final.kind==='num'?'Last step':'Finish'}</button>`;
+    }else{t.classList.add('no');t.disabled=true;C.wrong++;fb(o.fb||'Not quite. Look at the board and try again.','bad')}
+    return}
+  if(act==='snext'){C.si++;if(C.si>=last){if(p.final.kind==='num')C.phase='final';else return finish(false)}return draw()}
+  if(act==='check'){const v=parse($('ans').textContent);if(isNaN(v))return fb('Type your answer first.','info');
+    if(ab(v-p.final.value)<1e-6)return finish(C.mode==='solo');
+    if(C.mode==='with'){C.wrong++;return fb('Not quite. Look at the last line on the board.','bad')}
+    missSolo();C.solved=false;C.mode='with';C.si=0;C.wrong=0;C.phase='steps';draw();
+    return setTimeout(()=>fb('That one was not right yet. That is OK. Let\'s go through this same problem together, one step at a time.','info'),0)}
+  if(t.dataset.so!==undefined){const o=p.steps[last-1].opts[+t.dataset.so];
+    if(o.ok)return finish(true);
+    missSolo();t.classList.add('no');fb((o.fb?o.fb+' ':'')+'Tap "Walk me through it" to go step by step.','bad');return}
+});
+function speak(html){try{const d=document.createElement('div');d.innerHTML=html;let t=d.textContent.replace(/−/g,' minus ').replace(/÷/g,' divided by ').replace(/×/g,' times ').replace(/≤/g,' is less than or equal to ').replace(/≥/g,' is greater than or equal to ').replace(/</g,' is less than ').replace(/>/g,' is greater than ').replace(/₁/g,' 1').replace(/₂/g,' 2');
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+
+function renderProg(){
+  const ago=t=>{if(!t)return '';const d=Math.floor((Date.now()-t)/864e5);return d<1?'Today':d===1?'Yesterday':d+' days ago'};
+  $('progTable').innerHTML='<thead><tr><th>Topic</th><th>Stage</th><th>Solved</th><th>Hints</th><th>Last practiced</th></tr></thead><tbody>'+
+   SK.map(s=>{const r=rec(s.id);return `<tr><td>${s.n}</td><td>${status(r)[2]}</td><td class="n">${r.ok}</td><td class="n">${r.hints}</td><td>${ago(r.last)}</td></tr>`}).join('')+'</tbody>';
+  $('resetAsk').innerHTML='';
+}
+$('resetBtn').onclick=()=>{$('resetAsk').innerHTML='Erase everything? <button class="btn" id="resetYes">Yes, erase</button>';$('resetYes').onclick=()=>{ST={};save();renderProg()}};
+
+renderHome();
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>
